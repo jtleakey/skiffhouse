@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 16 118 82" fill="none" role="img" aria-labelledby="skiff-logo-title">
+  <title id="skiff-logo-title">Skiff House</title>
+  <!-- Wide, bold low-pitched timber roof chevron -->
+  <path fill="#221c17" d="
+    M53 22
+    L101 52
+    L84 52
+    L53 32.5
+    L22 52
+    L5 52 Z
+  "/>
+  <!-- Long, strongly forward-raked skiff hull -->
+  <path fill="#221c17" d="
+    M11 70
+    C41 74.5 78 72 115 57.5
+    L102 92
+    L20 92 Z
+  "/>
+</svg>
